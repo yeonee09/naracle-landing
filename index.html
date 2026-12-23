@@ -273,6 +273,7 @@
 
   /* ---------- press ---------- */
   .section--press{padding:88px 0 0}
+  .press-list{display:grid;gap:16px}
   .press-card{
     display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;
     padding:26px 32px 28px;border-radius:var(--radius);
@@ -482,6 +483,7 @@
     .reviews{grid-template-columns:1fr}
     .panel-wide{grid-template-columns:1fr;gap:10px;padding:24px 26px}
     .section--press{padding:64px 0 0}
+    .press-list{gap:12px}
     .press-card{grid-template-columns:auto 1fr;gap:16px;padding:22px 24px 24px}
     .press-mark{align-self:start;width:44px;height:44px;border-radius:12px}
     .press-mark svg{width:22px;height:22px}
@@ -758,19 +760,34 @@
         <p>특강 현장이 지역 언론에 소개된 기사입니다.</p>
       </div>
 
-      <a class="press-card reveal" href="https://naver.me/FM9L79ac" target="_blank" rel="noopener">
-        <span class="press-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h12.5V19H5.5A1.5 1.5 0 0 1 4 17.5V5.5Z"/><path d="M16.5 8.5H19a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-1.5 1.5h-2.5"/><path d="M7.5 9h5.5M7.5 12h5.5M7.5 15h3.5"/></svg>
-        </span>
-        <div class="press-body">
-          <div class="src">공간타일 <em>2026.06.23</em></div>
-          <h3>“AI가 작곡가가 되는 시대”… 미래디지털AI협회, Suno AI 음악 제작 특강 성황리 개최</h3>
-          <p>계연희 선임연구원이 진행한 「Suno AI로 나만의 음악 만들기」 특강 소식입니다.</p>
-        </div>
-        <span class="press-go">기사 보기
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8.5 8.5"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>
-        </span>
-      </a>
+      <div class="press-list">
+        <a class="press-card reveal" href="https://www.didimkorea.net/news/613851" target="_blank" rel="noopener noreferrer">
+          <span class="press-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h12.5V19H5.5A1.5 1.5 0 0 1 4 17.5V5.5Z"/><path d="M16.5 8.5H19a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-1.5 1.5h-2.5"/><path d="M7.5 9h5.5M7.5 12h5.5M7.5 15h3.5"/></svg>
+          </span>
+          <div class="press-body">
+            <div class="src">디딤코리아 <em>2026.12.09</em></div>
+            <h3>평균 75세 어르신들이 만든 백년시장 홍보 영상, QR로 만나다</h3>
+            <p>시립강북노인종합복지관 「강북 실버 AI크리에이터 '시장하다'」 15주 과정(강북 시니어 AI 공모전 1~3위 수상 · QR 작품 전시회 개최)을 소개한 기사입니다.</p>
+          </div>
+          <span class="press-go">기사 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8.5 8.5"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>
+          </span>
+        </a>
+        <a class="press-card reveal" href="https://naver.me/FM9L79ac" target="_blank" rel="noopener">
+          <span class="press-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h12.5V19H5.5A1.5 1.5 0 0 1 4 17.5V5.5Z"/><path d="M16.5 8.5H19a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-1.5 1.5h-2.5"/><path d="M7.5 9h5.5M7.5 12h5.5M7.5 15h3.5"/></svg>
+          </span>
+          <div class="press-body">
+            <div class="src">공간타일 <em>2026.06.23</em></div>
+            <h3>“AI가 작곡가가 되는 시대”… 미래디지털AI협회, Suno AI 음악 제작 특강 성황리 개최</h3>
+            <p>계연희 선임연구원이 진행한 「Suno AI로 나만의 음악 만들기」 특강 소식입니다.</p>
+          </div>
+          <span class="press-go">기사 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8.5 8.5"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>
+          </span>
+        </a>
+      </div>
     </div>
   </section>
 
